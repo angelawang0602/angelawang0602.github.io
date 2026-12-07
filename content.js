@@ -544,7 +544,6 @@ window.SITE_CONTENT = {
     emailLabel: "Email me",
     // Paste full URLs. Empty ones are hidden automatically.
     socials: [
-      { label: "253-304-0000", url: "tel:+12533040000" },
       { label: "LinkedIn",  url: "https://www.linkedin.com/in/angela-wang-776bab241/" },
       { label: "Resume",    url: "assets/Angela-Wang-Resume.pdf" },
     ],
