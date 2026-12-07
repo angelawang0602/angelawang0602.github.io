@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Angela Wang — Portfolio</title>
+  <meta name="description" content="Portfolio of Angela Wang" />
+  <meta name="color-scheme" content="light dark" />
+
+  <!-- Apply saved / system theme before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts (falls back to system fonts when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="so101.css" />
+
+  <!-- three.js for the 3D walkthrough, loaded from a CDN so the site still works
+       when index.html is opened by double-click (file://). walkthrough.js loads
+       these with import(); if they fail, a photo is shown instead. -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="nav__logo" href="#hero" data-content="logo"></a>
+
+      <button class="nav__menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Menu</span>
+        <span class="nav__menu-icon" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav__links" id="nav-links"></ul>
+
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.5" />
+          <path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8" />
+        </svg>
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <p class="noscript">This site needs JavaScript enabled to display its content.</p>
+    </noscript>
+
+    <section class="hero" id="hero" aria-labelledby="hero-name">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner"></div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container"></div>
+    </section>
+
+    <section class="section section--alt" id="projects" aria-labelledby="projects-heading">
+      <div class="container"></div>
+    </section>
+
+    <!-- Filled in by walkthrough.js (text lives in content.js → howItWorks) -->
+    <section class="section" id="how-it-works" aria-labelledby="how-it-works-heading">
+      <div class="container"></div>
+    </section>
+
+    <section class="section section--alt" id="so101" aria-labelledby="so101-heading">
+      <div class="container"></div>
+    </section>
+
+    <section class="section section--alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container"></div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container"></div>
+    </section>
+
+    <section class="section section--alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p data-content="footer"></p>
+      <a href="#hero" class="back-to-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- content.js must load before main.js -->
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+
+  <!-- 3D walkthrough: model data as plain scripts (works over file://), then the viewer -->
+  <script src="models/candy-sorter-groups.js"></script>
+  <script src="models/candy-sorter-model.js"></script>
+  <script src="walkthrough.js"></script>
+  <script src="models/so101-model.js"></script>
+  <script src="models/so101-joints.js"></script>
+  <script src="so101.js"></script>
+</body>
+</html>
