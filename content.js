@@ -26,8 +26,6 @@ window.SITE_CONTENT = {
   nav: [
     { label: "Projects",   target: "projects" },
     { label: "How it works", target: "how-it-works" },
-    { label: "Skills",     target: "skills" },
-    { label: "Experience", target: "experience" },
     { label: "Contact",    target: "contact" },
     { label: "Resume",     href: "assets/Angela-Wang-Resume.pdf" },
   ],
