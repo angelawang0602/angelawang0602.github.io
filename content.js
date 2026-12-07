@@ -24,7 +24,6 @@ window.SITE_CONTENT = {
 
   /* ---------- Navigation labels (order matches the page) ---------- */
   nav: [
-    { label: "About",      target: "about" },
     { label: "Projects",   target: "projects" },
     { label: "How it works", target: "how-it-works" },
     { label: "Skills",     target: "skills" },
