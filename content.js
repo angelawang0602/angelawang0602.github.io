@@ -29,6 +29,7 @@ window.SITE_CONTENT = {
     { label: "Skills",     target: "skills" },
     { label: "Experience", target: "experience" },
     { label: "Contact",    target: "contact" },
+    { label: "Resume",     href: "assets/Angela-Wang-Resume.pdf" },
   ],
 
   /* ---------- Hero (top of the page) ---------- */
@@ -37,7 +38,7 @@ window.SITE_CONTENT = {
     name: "Angela Wang",
     tagline: "Your tagline here — e.g. your role and what you love to build.",
     primaryCta:   { label: "View my work", href: "#projects" },
-    secondaryCta: { label: "Get in touch", href: "#contact" },
+    secondaryCta: { label: "See my resume", href: "assets/Angela-Wang-Resume.pdf", newTab: true },
   },
 
   /* ---------- About ---------- */
@@ -538,14 +539,14 @@ window.SITE_CONTENT = {
   /* ---------- Contact ---------- */
   contact: {
     heading: "Contact",
-    text: "Your contact blurb here — e.g. what kinds of messages or opportunities you welcome.",
-    email: "you@example.com",           // replace with the email you want to show publicly
+    text: "Feel free to reach out about internships, projects, or engineering opportunities.",
+    email: "Angela31@bu.edu",
     emailLabel: "Email me",
     // Paste full URLs. Empty ones are hidden automatically.
     socials: [
-      { label: "GitHub",    url: "" },
-      { label: "LinkedIn",  url: "" },
-      { label: "Resume",    url: "" },   // e.g. "files/resume.pdf"
+      { label: "253-304-0000", url: "tel:+12533040000" },
+      { label: "LinkedIn",  url: "https://www.linkedin.com/in/angela-wang-776bab241/" },
+      { label: "Resume",    url: "assets/Angela-Wang-Resume.pdf" },
     ],
   },
 

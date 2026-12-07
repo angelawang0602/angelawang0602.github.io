@@ -77,8 +77,10 @@
   /* ---------- Nav ---------- */
   var navList = document.getElementById("nav-links");
   list(C.nav).forEach(function (item) {
-    if (!document.getElementById(item.target)) return;
-    navList.appendChild(el("li", null, [el("a", { href: "#" + item.target, text: item.label })]));
+    if (!item.href && !document.getElementById(item.target)) return;
+    navList.appendChild(el("li", null, [item.href
+      ? el("a", { href: item.href, target: "_blank", rel: "noopener", text: item.label })
+      : el("a", { href: "#" + item.target, text: item.label })]));
   });
 
   /* ---------- Hero ---------- */
@@ -89,7 +91,9 @@
     ctas.appendChild(el("a", { class: "btn btn--primary", href: hero.primaryCta.href || "#projects" }, [hero.primaryCta.label, arrow()]));
   }
   if (hero.secondaryCta && has(hero.secondaryCta.label)) {
-    ctas.appendChild(el("a", { class: "btn btn--ghost", href: hero.secondaryCta.href || "#contact" }, [hero.secondaryCta.label]));
+    var sec = { class: "btn btn--ghost", href: hero.secondaryCta.href || "#contact" };
+    if (hero.secondaryCta.newTab) { sec.target = "_blank"; sec.rel = "noopener"; }
+    ctas.appendChild(el("a", sec, [hero.secondaryCta.label]));
   }
   [
     has(hero.eyebrow) && el("p", { class: "hero__eyebrow reveal", text: hero.eyebrow }),
