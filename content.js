@@ -34,7 +34,7 @@ window.SITE_CONTENT = {
   hero: {
     eyebrow: "Hi, I'm",
     name: "Angela Wang",
-    tagline: "Your tagline here — e.g. your role and what you love to build.",
+    tagline: "Mechanical Engineering student at Boston University, minoring in Business. I design, build, and program machines that actually move.",
     primaryCta:   { label: "View my work", href: "#projects" },
     secondaryCta: { label: "See my resume", href: "assets/Angela-Wang-Resume.pdf", newTab: true },
   },
